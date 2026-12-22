@@ -1,10 +1,10 @@
 # Portfolyo sitesi: tasarım kararları
 
-Tarih: 22 Aralık 2026 · Durum: Öznur onayladı · Yayın adresi: `https://demiraloznur.github.io`
+Tarih: 22 Aralık 2026 · Yayın adresi: `https://demiraloznur.github.io`
 
 ## Amaç
 
-İşverenin ilk ekranda Öznur'u ve işlerini birlikte görmesi, CV'ye ve iletişime kolayca ulaşması.
+İşverenin ilk ekranda beni ve işlerimi birlikte görmesi, CV'ye ve iletişime kolayca ulaşması.
 Yapay zeka kullanımı sitede değil, README'de belirtilir.
 
 ## Yaklaşımlar
@@ -59,11 +59,11 @@ Bölümler arasındaki renk sınırı yumuşaktır; yalnızca açılış ile Pro
 ## Hareket kuralları
 
 - Yazılar oynamaz; hareket görsellerde ve çizgidedir.
-- Hareket azaltma tercihi açıksa ya da JavaScript kapalıysa bütün içerik hareketsiz görünür.
+- Hareket azaltma tercihi açıksa bütün içerik hareketsiz görünür. JavaScript kapalıysa proje kartlarının yerini GitHub profilinin bağlantısı alır.
 - Kütüphane ve derleme adımı yoktur.
 
 ## Kaçınılacaklar
 
-- Telefon numarası, orijinal fotoğraf ve kaynak dosyaların repoya girmesi
+- Kişisel bilgilerin, orijinal fotoğrafın ve kaynak dosyaların repoya girmesi
 - Kalp, süs, yuvarlak hatlı yazı gibi pembeyi "tatlı" gösterecek öğeler
-- Öznur'un anlatamayacağı bir iddia
+- Kendim anlatamayacağım bir iddia
