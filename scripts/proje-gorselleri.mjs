@@ -3,7 +3,7 @@ import sharp from 'sharp';
 
 const KAYNAKLAR = {
   'olcu-studio': '../olcu-studio-panel/docs/ekran-goruntuleri/ozet.png',
-  'shadow-and-bones': '../shadow-and-bones-gym/docs/screenshot.jpg',
+  'shadow-and-bones': '../shadow-and-bones-gym-3d/docs/gorseller/hero.jpg',
 };
 
 for (const [ad, yol] of Object.entries(KAYNAKLAR))

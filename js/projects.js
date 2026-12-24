@@ -15,10 +15,10 @@ export const projects = [
     id: 'shadow-and-bones',
     title: 'Shadow and Bones Gym',
     description:
-      'Hayali bir spor salonu için kaydırmaya bağlı animasyonlarla tek sayfalık tanıtım sitesi. Mobil uyumlu, hareket azaltma ve kontrast kontrollü.',
-    tech: 'JavaScript, GSAP, Lenis',
+      'Hayali bir spor salonu için 3D tanıtım sitesi. Sayfayı kaydırdıkça dumbbell parçalarına ayrılıyor; program sayfaları, ders saatleri ve üç adımlı üyelik akışı var.',
+    tech: 'JavaScript, Three.js, GSAP, Blender',
     gorsel: 'shadow-and-bones',
-    alt: 'Shadow and Bones Gym sitesinin açılışı: karanlık bir salon fotoğrafı üzerinde “Güç burada başlar” başlığı',
+    alt: 'Shadow and Bones Gym sitesinin açılışı: siyah zeminde 3D bir dumbbell ve yanında “Ağırlığı sen seç” başlığı',
     linkler: [
       { metin: 'Siteyi aç', url: 'https://demiraloznur.github.io/shadow-and-bones-gym/' },
       { metin: 'Kodu gör', url: 'https://github.com/demiraloznur/shadow-and-bones-gym' },

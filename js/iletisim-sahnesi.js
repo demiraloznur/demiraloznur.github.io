@@ -4,10 +4,10 @@ import { ara, ilerleme, sinirla, yumusat } from './hareket.js';
 // Satırlar projelerden alıntı: ölçü studio (C#, SQL) ve Shadow and Bones Gym (JavaScript).
 export const BASAMAKLAR = [
   'return user.IsAdmin', 'SELECT Projects.*', "ease: 'none'", 'project.CustomerId == user.Id',
-  'JOIN Users', 'gsap.to(track)', '.OrderBy(p => p.EndDate)', 'FROM Projects', "start: 'top top'",
-  'Total = list.Count', 'WHERE ProjectId = @id', 'invalidateOnRefresh: true',
-  'string Hash(string password)', 'ON DELETE CASCADE', 'scrub: SCRUB', 'Upcoming = open',
-  'PRIMARY KEY', 'pin: true',
+  'JOIN Users', 'gsap.to(follower)', '.OrderBy(p => p.EndDate)', 'FROM Projects', 'scene.add(model)',
+  'Total = list.Count', 'WHERE ProjectId = @id', 'camera.position.set(x, y, eye)',
+  'string Hash(string password)', 'ON DELETE CASCADE', 'scrub: SMOOTH_SECONDS', 'Upcoming = open',
+  'PRIMARY KEY', 'antialias: true',
 ];
 
 // Hız ayarları
